@@ -1,7 +1,7 @@
 #define TX_PIN 18
 
 // Total time per data bit. Each bit is sent as two halves (Manchester).
-const unsigned long BIT_DURATION = 100;          // ms per bit (10 bits/sec)
+const unsigned long BIT_DURATION = 40;          // ms per bit (10 bits/sec)
 const unsigned long HALF_BIT = BIT_DURATION / 2; // ms per half-bit
 
 // State machine for Serial setup menu

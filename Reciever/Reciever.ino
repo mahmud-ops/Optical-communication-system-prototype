@@ -26,7 +26,7 @@ Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
 // Nominal bit time. MUST match the transmitter's BIT_DURATION.
 // (Each bit = two halves. The receiver re-syncs on every edge,
 //  and measures the real bit time from the preamble.)
-const unsigned long BIT_DURATION_MS = 100;
+const unsigned long BIT_DURATION_MS = 40;
 const unsigned long BIT_DURATION_US = BIT_DURATION_MS * 1000;
 
 // Photodiode: dark ~ 0, light ~ 190 at 5 cm (measured).
