@@ -2,8 +2,6 @@
 
 An experimental **Visible Light Communication (VLC)** system built with ESP32 microcontrollers, exploring how digital data can be transmitted through visible light instead of conventional radio waves.
 
-This project is developed as part of the **CSE2200 hardware project at Pabna University of Science and Technology (PUST), Bangladesh**.
-
 The goal is to build a working optical communication prototype, understand the hardware and software behind it, and explore the engineering challenges of transmitting digital information through light.
 
 ## Project Story
